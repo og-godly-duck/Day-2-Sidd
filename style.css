@@ -1,0 +1,48 @@
+.song-hero {
+  background: linear-gradient(135deg, #ff6ec4, #7873f5);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.song-hero h2 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.song-hero p {
+  font-size: 20px;
+}
+
+.songs-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.song-card {
+  background-color: white;
+  width: 300px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.song-card h3 {
+  color: #7873f5;
+  margin-bottom: 10px;
+}
+
+.song-card p {
+  margin-bottom: 15px;
+}
+
+.song-card audio {
+  width: 100%;
+}
+
+.song-card:hover {
+  transform: scale(1.03);
+  transition: 0.3s;
+}
